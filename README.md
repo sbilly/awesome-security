@@ -257,7 +257,10 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [UDcide](https://github.com/UDcide/udcide) - Android Malware Behavior Editor.
 - [reFlutter](https://github.com/ptswarm/reFlutter) - Flutter Reverse Engineering Framework
 
-### Forensics
+#
+- [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Rootless, PC-free Android and HyperOS debloater and background firewall that stops 260+ firmware spyware services and locks background drainers in an AppOps and BPF chain3 Background Jail.
+
+## Forensics
 
 - [grr](https://github.com/google/grr) - GRR Rapid Response is an incident response framework focused on remote live forensics.
 - [Volatility](https://github.com/volatilityfoundation/volatility) - Python based memory extraction and analysis framework.
