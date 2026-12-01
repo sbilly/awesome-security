@@ -400,6 +400,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Preflight](https://github.com/spectralops/preflight) - helps you verify scripts and executables to mitigate supply chain attacks in your CI and other systems.
 - [Teller](https://github.com/spectralops/teller) - a secrets management tool for devops and developers - manage secrets across multiple vaults and keystores from a single place.
 - [cve-ape](https://github.com/baalmor/cve-ape) - A non-intrusive CVE scanner for embedding in test and CI environments that can scan package lists and individual packages for existing CVEs via locally stored CVE database. Can also be used as an offline CVE scanner for e.g. OT/ICS. 
+- [DepWarden](https://depwarden.in) - Free Software Composition Analysis (SCA) & supply-chain security platform. Scans manifests and lockfiles across 15+ ecosystems for CVEs, license issues, and typosquatting, with SBOM export (CycloneDX/SPDX), integrated SAST, and CVE Watch email alerts for new vulnerabilities in deployed projects.
 - [Selefra](https://github.com/selefra/selefra) - An open-source policy-as-code software that provides analytics for multi-cloud and SaaS.
 
 ## Terminal
