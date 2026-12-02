@@ -445,6 +445,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 
 - [FingerprintJS](https://github.com/fingerprintjs/fingerprintjs) - Identifies browser and hybrid mobile application users even when they purge data storage. Allows you to detect account takeovers, account sharing and repeated malicious activity.
 - [FingerprintJS Android](https://github.com/fingerprintjs/fingerprint-android) - Identifies Android application users even when they purge data storage. Allows you to detect account takeovers, account sharing and repeated malicious activity.
+- [Intelliacore](https://github.com/HamzaQai/intelliacore-mcp-afip) - Open MCP server and REST fraud-intelligence platform separating Proven deterministic findings from Reported open-list sightings (RDAP/TLS/DNS/ML website audit, volatile-RAM supplier PDF invoice & IBAN verification across 11 bank directories, EU VIES/GLEIF KYB, brand lookalike DNS scan, and 5-chain crypto wallet screening).
 
 ## EBooks
 
