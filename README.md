@@ -222,6 +222,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [LOKI](https://github.com/Neo23x0/Loki) - Simple Indicators of Compromise and Incident Response Scanner
 - [rkhunter](http://rkhunter.sourceforge.net/) - A Rootkit Hunter for Linux
 - [ClamAv](http://www.clamav.net/) - ClamAV® is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
+- [YARA Threat Defense Engine](https://github.com/Ethan-da-Tech-Wizard/yara-threat-defense-engine) - Offline dual-engine scanner pairing AOT-compiled YARA with ClamAV inside a non-executable staging directory, including `.gguf` model header checks and SHA-256 forensic JSON receipts.
 
 ### Content Disarm & Reconstruct
 
