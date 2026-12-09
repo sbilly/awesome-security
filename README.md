@@ -338,6 +338,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Trust Scan](https://github.com/undeadlist/trust-scan) - URL security scanner with WHOIS, SSL, threat intelligence (URLhaus, PhishTank, Spamhaus), and 40+ scam/phishing pattern detection. Includes optional AI analysis via Ollama. ([Demo](https://aibuilds.net))
 - [react2shell-scanner](https://github.com/nxgn-kd01/react2shell-scanner) - Detect CVE-2025-55182 (React2Shell) RCE vulnerability in React Server Components. Scans React 19.x and Next.js projects for critical remote code execution flaws.
 - [shai-hulud-scanner](https://github.com/nxgn-kd01/shai-hulud-scanner) - Detect indicators of compromise from the Shai Hulud 2.0 npm supply chain attack that compromised 796+ packages. Performs comprehensive security checks for malicious files, hashes, and patterns.
+- [PatchLabs CLI](https://github.com/manra399/patchlabs-cli) - Open-source (Apache-2.0) scanner for apps built on Supabase with AI app builders such as Lovable, Bolt or Cursor. Checks row-level security policies, grants and storage rules in the repo's migrations, finds leaked keys and risky code, and grades a live site's security headers. Outputs SARIF and runs as a GitHub Action.
 
 
 ### Runtime Application Self-Protection
