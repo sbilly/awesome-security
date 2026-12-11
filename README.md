@@ -406,6 +406,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 
 * [shellfirm](https://github.com/kaplanelad/shellfirm) - It is a handy utility to help avoid running dangerous commands with an extra approval step. You will immediately get a small prompt challenge that will double verify your action when risky patterns are detected.
 * [shellclear](https://github.com/rusty-ferris-club/shellclear) - It helps you to Secure your shell history commands by finding sensitive commands in your all history commands and allowing you to clean them.
+* [Vestige](https://github.com/samvallad33/vestige) - Deterministic Rust safety kernel and causal proof OS for AI coding agents, enforcing 102+ pre-execution terminal rules locally under 10ms alongside a BLAKE3 hash-chained audit ledger and offline in-toto DSSE proof-carrying PR verification.
 
 
 ## Operating Systems
