@@ -62,6 +62,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [Network-segmentation-cheat-sheet](https://github.com/sergiomarotco/Network-segmentation-cheat-sheet) - This project was created to publish the best practices for segmentation of the corporate network of any company. In general, the schemes in this project are suitable for any company.
 
 ### Scanning / Pentesting
+- CoreSec.io - Free passive website and API security scanner: TLS and certificate chain, security headers, DNS and email auth, open ports, exposed source maps and leaked client-side keys. Each finding comes with the exact header or config line that fixes it. Sends no exploit traffic.
 
 - [OpenVAS](http://www.openvas.org/) - OpenVAS is a framework of several services and tools offering a comprehensive and powerful vulnerability scanning and vulnerability management solution.
 - [Metasploit Framework](https://github.com/rapid7/metasploit-framework) - A tool for developing and executing exploit code against a remote target machine. Other important sub-projects include the Opcode Database, shellcode archive and related research.
