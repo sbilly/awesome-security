@@ -57,6 +57,8 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 
 ## Network
 
+- [money-link-preview-api](https://rapidapi.com/MahmoudE/api/money-link-preview-contacts-security-headers-api) - SSRF-guarded link preview, contact extractor, and HTTP security header auditor API & MCP server.
+
 ### Network architecture
 
 - [Network-segmentation-cheat-sheet](https://github.com/sergiomarotco/Network-segmentation-cheat-sheet) - This project was created to publish the best practices for segmentation of the corporate network of any company. In general, the schemes in this project are suitable for any company.
