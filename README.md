@@ -256,6 +256,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [frida](https://github.com/frida/frida) - Dynamic instrumentation toolkit for developers, reverse-engineers, and security researchers.
 - [UDcide](https://github.com/UDcide/udcide) - Android Malware Behavior Editor.
 - [reFlutter](https://github.com/ptswarm/reFlutter) - Flutter Reverse Engineering Framework
+- [Innora-Sentinel](https://github.com/sgInnora/sentinel-action) - AI-driven security analysis platform for APK/ELF/PE/Mach-O and firmware formats: 1017 runtime analysis tools, multi-LLM routing, MASVS 2.1 compliance reporting, and a public detection-quality benchmark (semantic recall 0.9479, FP rate 0.0 on held-out blind test sets).
 
 ### Forensics
 
