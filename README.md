@@ -296,6 +296,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 ## Social Engineering
 
 - [Gophish](https://getgophish.com/) - An Open-Source Phishing Framework.
+- [Clayvoyant](https://github.com/xIBBAx/clayvoyant) - An open-source Python and Blender CLI for creating local clay stop-motion security-awareness training films and A4 posters from YAML scripts, with 12 starter phishing and social-engineering scenarios.
 
 ## Web
 
