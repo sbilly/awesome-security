@@ -222,6 +222,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [LOKI](https://github.com/Neo23x0/Loki) - Simple Indicators of Compromise and Incident Response Scanner
 - [rkhunter](http://rkhunter.sourceforge.net/) - A Rootkit Hunter for Linux
 - [ClamAv](http://www.clamav.net/) - ClamAV® is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
+- [BaitGuard](https://github.com/socialtommy/BaitGuard) - Free, open-source bait-file antivirus for Windows. Plants fake passwords, wallets and documents and freezes any program that touches them; also guards real browser password stores and quarantines stolen copies.
 
 ### Content Disarm & Reconstruct
 
