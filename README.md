@@ -42,6 +42,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
   - [Usability](#usability)
   - [Big Data](#big-data)
   - [DevOps](#devops)
+  - [Threat Modeling](#threat-modeling)
   - [Terminal](#terminal)
   - [Operating Systems](#operating-systems)
     - [Online resources](#online-resources)
@@ -401,6 +402,16 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Teller](https://github.com/spectralops/teller) - a secrets management tool for devops and developers - manage secrets across multiple vaults and keystores from a single place.
 - [cve-ape](https://github.com/baalmor/cve-ape) - A non-intrusive CVE scanner for embedding in test and CI environments that can scan package lists and individual packages for existing CVEs via locally stored CVE database. Can also be used as an offline CVE scanner for e.g. OT/ICS. 
 - [Selefra](https://github.com/selefra/selefra) - An open-source policy-as-code software that provides analytics for multi-cloud and SaaS.
+
+## Threat Modeling
+
+- [OWASP Threat Dragon](https://github.com/OWASP/threat-dragon) - Open source threat modeling tool for drawing data flow diagrams and recording threats with STRIDE, LINDDUN and other methodologies.
+- [OWASP pytm](https://github.com/OWASP/pytm) - Pythonic framework for threat modeling: describe the system in code and generate data flow diagrams, sequence diagrams and threat reports.
+- [Threagile](https://github.com/Threagile/threagile) - Agile threat modeling toolkit that derives risks, diagrams and reports from a declarative YAML model checked into the repository.
+- [Threat Composer](https://github.com/awslabs/threat-composer) - Tool for writing threat statements, assumptions and mitigations in a structured, reviewable way.
+- [STRIDE GPT](https://github.com/mrwadams/stride-gpt) - LLM-assisted threat modeling tool that generates STRIDE threat models, attack trees and test cases from an application description.
+- [spec-kit-threatspec](https://github.com/hupe1980/spec-kit-threatspec) - Threat modeling and security-requirement traceability extension for Spec Kit, with CI checks that every security requirement is backed by tests.
+- [spec-kit-attacktree](https://github.com/hupe1980/spec-kit-attacktree) - Attack tree extension for Spec Kit that models attacker paths from a feature spec, simulates which controls cut them, and verifies each control with evidence.
 
 ## Terminal
 
