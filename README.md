@@ -411,6 +411,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Threat Composer](https://github.com/awslabs/threat-composer) - Tool for writing threat statements, assumptions and mitigations in a structured, reviewable way.
 - [STRIDE GPT](https://github.com/mrwadams/stride-gpt) - LLM-assisted threat modeling tool that generates STRIDE threat models, attack trees and test cases from an application description.
 - [spec-kit-threatspec](https://github.com/hupe1980/spec-kit-threatspec) - Threat modeling and security-requirement traceability extension for Spec Kit, with CI checks that every security requirement is backed by tests.
+- [spec-kit-attacktree](https://github.com/hupe1980/spec-kit-attacktree) - Attack tree extension for Spec Kit that models attacker paths from a feature spec, simulates which controls cut them, and verifies each control with evidence.
 
 ## Terminal
 
