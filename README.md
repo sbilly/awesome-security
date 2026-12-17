@@ -440,6 +440,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [passpie](https://github.com/marcwebbie/passpie) - Multiplatform command-line password manager
 - [Vault](https://www.vaultproject.io/) - An encrypted datastore secure enough to hold environment and application secrets.
 - [LunaSec](https://github.com/lunasec-io/lunasec) - Database for PII with automatic encryption/tokenization, sandboxed components for handling data, and centralized authorization controls.
+- [Hedgerow](https://github.com/benc-data/hedgerow) - Proxy that encrypts chosen PostgreSQL and MongoDB fields before they are stored, with blind-index lookups, per-caller masking and canary records.
 
 ## Fraud prevention
 
