@@ -440,6 +440,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [passpie](https://github.com/marcwebbie/passpie) - Multiplatform command-line password manager
 - [Vault](https://www.vaultproject.io/) - An encrypted datastore secure enough to hold environment and application secrets.
 - [LunaSec](https://github.com/lunasec-io/lunasec) - Database for PII with automatic encryption/tokenization, sandboxed components for handling data, and centralized authorization controls.
+- [scrt.link](https://github.com/stophecom/scrt-link-v2) - Share passwords, keys and files through end-to-end encrypted, one-time links that self-destruct after viewing. Open source, with an API, CLI and MCP server.
 
 ## Fraud prevention
 
