@@ -292,6 +292,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [PhishStats](https://phishstats.info/) - Phishing Statistics with search for IP, domain and website title.
 - [Threat Jammer](https://threatjammer.com) - REST API service that allows developers, security engineers, and other IT professionals to access curated threat intelligence data from a variety of sources.
 - [Cyberowl](https://github.com/karimhabush/cyberowl) - A daily updated summary of the most frequent types of security incidents currently being reported from different sources.
+- [CVE Exploit Tracker](https://logicencoder.com/cve-exploit-tracker/) - Free tracker of vulnerabilities exploited in the wild: the CISA KEV catalog joined with critical NVD publications and FIRST EPSS scores, ranked by patch urgency and remediation due date, with a page per CVE and per vendor. Refreshed every six hours.
 
 ## Social Engineering
 
