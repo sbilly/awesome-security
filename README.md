@@ -362,6 +362,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Making Sense of Cyber Security](https://www.manning.com/books/making-sense-of-cyber-security) - A jargon-free, practical guide to the key concepts, terminology, and technologies of cybersecurity perfect for anyone planning or implementing a security strategy. (early access, published continuously, final release early 2022)
 - [Security Checklist by OWASP](https://owasp.org/www-project-application-security-verification-standard/) - A checklist by OWASP for testing web applications based on assurance level. Covers multiple topics like Architecture, IAM, Sanitization, Cryptography and Secure Configuration.
 - [Pompelmi](https://github.com/pompelmi/pompelmi) - Node.js file-upload malware scanner with MIME sniffing, ZIP-bomb protection and optional YARA rules.
+- [QuotientGate](https://github.com/osukeaso/quotient-gate) - Zero-execution static verifier for TS, JS, Python, Rust, and Go repos (including MCP servers). Traces dominator guard paths (`AUTH_GUARD`, `KILL_SWITCH`), flags eval-gaming tests, and emits Paige-Tarjan weak bisimulation quotients as Mermaid/SVG.
 
 ## Exploits & Payloads
 
