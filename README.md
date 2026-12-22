@@ -423,6 +423,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Security @ Distrowatch](http://distrowatch.com/search.php?category=Security) - Website dedicated to talking about, reviewing and keeping up to date with open source operating systems
 - [Hardening Windows 10](https://www.hardenwindows10forsecurity.com/) - Guide for hardening Windows 10
 
+- [pawsoff](https://github.com/developerannaliese/pawsoff) - Local PII redaction for AI coding tools. Sits between you and AI, swaps real personal data for fakes before anything leaves your machine. Zero dependencies, fail-closed design.
 ## Datastores
 
 - [databunker](https://databunker.org/) - Databunker is an address book on steroids for storing personal data. GDPR and encryption are out of the box.
