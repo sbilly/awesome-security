@@ -226,6 +226,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 ### Content Disarm & Reconstruct
 
 - [DocBleach](https://github.com/docbleach/DocBleach) - An open-source Content Disarm & Reconstruct software sanitizing Office, PDF and RTF Documents.
+- [pdf-redaction-audit](https://github.com/leonvarga-dev/pdf-redaction-audit) - Zero-dependency Python and Node.js CLI to audit PDF files locally for leaky black-box redactions over still-extractable text streams.
 
 ### Configuration Management
 
