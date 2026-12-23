@@ -421,6 +421,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Security related Operating Systems @ Rawsec](https://inventory.raw.pm/operating_systems.html) - Complete list of security related operating systems
 - [Best Linux Penetration Testing Distributions @ CyberPunk](https://www.cyberpunk.rs/category/pentest-linux-distros) - Description of main penetration testing distributions
 - [Security @ Distrowatch](http://distrowatch.com/search.php?category=Security) - Website dedicated to talking about, reviewing and keeping up to date with open source operating systems
+- [Most Secure Linux Distros by Threat Model @ Secure-OS](https://secure-os.org/articles/most-secure-linux-distros/) - Compares Qubes OS, Tails, Whonix, Kicksecure, Fedora Atomic, openSUSE MicroOS and Alpine by the threats each one actually mitigates
 - [Hardening Windows 10](https://www.hardenwindows10forsecurity.com/) - Guide for hardening Windows 10
 
 ## Datastores
