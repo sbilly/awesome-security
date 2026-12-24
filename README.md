@@ -222,6 +222,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [LOKI](https://github.com/Neo23x0/Loki) - Simple Indicators of Compromise and Incident Response Scanner
 - [rkhunter](http://rkhunter.sourceforge.net/) - A Rootkit Hunter for Linux
 - [ClamAv](http://www.clamav.net/) - ClamAV® is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
+- [HearthAV](https://github.com/Adri6336/HearthAV) - Free, fast, and open source Linux desktop antivirus for detecting novel threats without signatures, intercepting malicious copied commands, managing a dynamic stateful firewall, running offline scans, and effectively doing everything it can to protect you against AI generated malware and intrusion attempts without relying on local or frontier LLMs directly. Its whitepaper is [here](https://github.com/Adri6336/HearthAV/blob/main/end-user%20HearthAV%20whitepaper.pdf).
 
 ### Content Disarm & Reconstruct
 
