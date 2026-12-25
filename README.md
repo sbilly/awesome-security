@@ -362,6 +362,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Making Sense of Cyber Security](https://www.manning.com/books/making-sense-of-cyber-security) - A jargon-free, practical guide to the key concepts, terminology, and technologies of cybersecurity perfect for anyone planning or implementing a security strategy. (early access, published continuously, final release early 2022)
 - [Security Checklist by OWASP](https://owasp.org/www-project-application-security-verification-standard/) - A checklist by OWASP for testing web applications based on assurance level. Covers multiple topics like Architecture, IAM, Sanitization, Cryptography and Secure Configuration.
 - [Pompelmi](https://github.com/pompelmi/pompelmi) - Node.js file-upload malware scanner with MIME sniffing, ZIP-bomb protection and optional YARA rules.
+- [NyxSynth PQC x402 Proof Harness](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) - Zero-dependency Go 1.27 NIST FIPS 203/204 (ML-KEM-768, ML-DSA-65) and key-committing AES-256-GCM cryptography benchmark with scoped AI agent mandate verification and a TLA+ BFT safety specification.
 
 ## Exploits & Payloads
 
