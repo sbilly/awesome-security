@@ -403,7 +403,6 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Selefra](https://github.com/selefra/selefra) - An open-source policy-as-code software that provides analytics for multi-cloud and SaaS.
 - [CertCliff 2027](https://github.com/NGrey9/certcliff-2027) - Zero-dependency CLI, GitHub Action, and MCP server for auditing TLS certificates against CA/B Forum SC-081v3 100-day validity limits and Chrome 164 CA distrust.
 
-
 ## Terminal
 
 * [shellfirm](https://github.com/kaplanelad/shellfirm) - It is a handy utility to help avoid running dangerous commands with an extra approval step. You will immediately get a small prompt challenge that will double verify your action when risky patterns are detected.
