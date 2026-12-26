@@ -395,6 +395,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 ## DevOps
 
 - [Securing DevOps](https://manning.com/books/securing-devops) - A book on Security techniques for DevOps that reviews state of the art practices used in securing web applications and their infrastructure.
+- [zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - MIT-licensed offline CI/CD compliance gate for secret scanning, GDPR PII detection, and EU DORA/NIS2/ISO 27001 checks with zero external egress
 - [ansible-os-hardening](https://github.com/dev-sec/ansible-os-hardening) - Ansible role for OS hardening
 - [Trivy](https://github.com/aquasecurity/trivy) - A simple and comprehensive vulnerability scanner for containers and other artifacts, suitable for CI. 
 - [Preflight](https://github.com/spectralops/preflight) - helps you verify scripts and executables to mitigate supply chain attacks in your CI and other systems.
