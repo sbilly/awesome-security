@@ -226,6 +226,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 ### Content Disarm & Reconstruct
 
 - [DocBleach](https://github.com/docbleach/DocBleach) - An open-source Content Disarm & Reconstruct software sanitizing Office, PDF and RTF Documents.
+- [ZENOS Clean Copy](https://github.com/zenos-org/zenos/blob/main/docs/DISARM.md) - An open-source Content Disarm & Reconstruct service that decodes images, PDFs, Office documents, audio, video and ZIP archives in a sandbox (gVisor or bubblewrap) and returns only a newly written copy. Installs as a Debian package.
 
 ### Configuration Management
 
