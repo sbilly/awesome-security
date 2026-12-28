@@ -292,6 +292,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [PhishStats](https://phishstats.info/) - Phishing Statistics with search for IP, domain and website title.
 - [Threat Jammer](https://threatjammer.com) - REST API service that allows developers, security engineers, and other IT professionals to access curated threat intelligence data from a variety of sources.
 - [Cyberowl](https://github.com/karimhabush/cyberowl) - A daily updated summary of the most frequent types of security incidents currently being reported from different sources.
+- [FirstSignal: Cyber Intel](https://firstsignalcyber.com/) - Private iPhone and Android app (free tier, no account) that tracks CISA KEV, ENISA EUVD, NVD, EPSS, and vendor security advisories for your chosen products, keeping your stack, watchlists, and alerts on your phone with no account needed.
 
 ## Social Engineering
 
