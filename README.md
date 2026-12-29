@@ -62,6 +62,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [Network-segmentation-cheat-sheet](https://github.com/sergiomarotco/Network-segmentation-cheat-sheet) - This project was created to publish the best practices for segmentation of the corporate network of any company. In general, the schemes in this project are suitable for any company.
 
 ### Scanning / Pentesting
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine (Blood language): verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, re-hash on read, verified rootfs assembly. 0.8 MB static binary, no daemon. MIT.
 
 - [OpenVAS](http://www.openvas.org/) - OpenVAS is a framework of several services and tools offering a comprehensive and powerful vulnerability scanning and vulnerability management solution.
 - [Metasploit Framework](https://github.com/rapid7/metasploit-framework) - A tool for developing and executing exploit code against a remote target machine. Other important sub-projects include the Opcode Database, shellcode archive and related research.
