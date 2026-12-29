@@ -191,6 +191,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [rspamd](https://github.com/rspamd/rspamd) - Fast, free and open-source spam filtering system.
 - [SpamAssassin](https://spamassassin.apache.org/) - A powerful and popular email spam filter employing a variety of detection technique.
 - [Scammer-List](https://scammerlist.now.sh/) - A free open source AI based Scam and Spam Finder with a free API
+- [Perspective Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) - Open-source drop-in Google Perspective API migration & multimodal short-video safety gate MCP server with deterministic local anti-spam/toxicity pre-filtering and fail-closed RPC.
 
 ### Docker Images for Penetration Testing & Security
 
