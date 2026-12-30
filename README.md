@@ -401,6 +401,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Teller](https://github.com/spectralops/teller) - a secrets management tool for devops and developers - manage secrets across multiple vaults and keystores from a single place.
 - [cve-ape](https://github.com/baalmor/cve-ape) - A non-intrusive CVE scanner for embedding in test and CI environments that can scan package lists and individual packages for existing CVEs via locally stored CVE database. Can also be used as an offline CVE scanner for e.g. OT/ICS. 
 - [Selefra](https://github.com/selefra/selefra) - An open-source policy-as-code software that provides analytics for multi-cloud and SaaS.
+- [Liebreich Zero-Egress Compliance Gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - MIT-licensed, zero-egress Python CLI and GitHub Action for PR secret scanning and EU compliance checks (DORA, NIS2, EU AI Act) with SARIF 2.1.0 output and SHA-256/Ed25519 audit receipts.
 
 ## Terminal
 
