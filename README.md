@@ -305,6 +305,7 @@ Thanks to all [contributors](https://github.com/sbilly/awesome-security/graphs/c
 - [Portswigger](https://portswigger.net) - PortSwigger offers tools for web application security, testing & scanning. Choose from a wide range of security tools & identify the very latest vulnerabilities.
 
 ### Web Application Firewall
+- [Sovereign Zero-Trust Gateway](https://github.com/ahmed69boukhrouf-crypto/sovereign-zero-trust-gateway) - Air-gapped, 100% on-premise Zero-Trust Control Plane, linear-time WAF, and Go SSH-2.0 Bastion with <3ms Auto Kill-Switch, Inline DLP, and Linux Foundation OpenSSF Best Practices (100% Passing).
 
 - [ModSecurity](http://www.modsecurity.org/) - ModSecurity is a toolkit for real-time web application monitoring, logging, and access control.
 - [BunkerWeb](https://github.com/bunkerity/bunkerweb) - BunkerWeb is a full-featured open-source web server with ModeSecurity WAF, HTTPS with transparent Let's Encrypt renewal, automatic ban of strange behaviors based on HTTP codes, bot and bad IPs block, connection limits, state-of-the-art security presets, Web UI and much more.
