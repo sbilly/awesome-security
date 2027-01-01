@@ -401,7 +401,7 @@ Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technolog
 - [Teller](https://github.com/spectralops/teller) - a secrets management tool for devops and developers - manage secrets across multiple vaults and keystores from a single place.
 - [cve-ape](https://github.com/baalmor/cve-ape) - A non-intrusive CVE scanner for embedding in test and CI environments that can scan package lists and individual packages for existing CVEs via locally stored CVE database. Can also be used as an offline CVE scanner for e.g. OT/ICS. 
 - [Selefra](https://github.com/selefra/selefra) - An open-source policy-as-code software that provides analytics for multi-cloud and SaaS.
-- [RemMap Kubernetes and IaC audit](https://github.com/remmapai/remmap) - Offline, zero-dependency static security auditor (`remmap k8s`) for Kubernetes manifests, Helm values, Terraform, Dockerfiles, and Docker Compose files, with SARIF 2.1.0 output. Included in flagship RemMap v0.14.0, MIT.
+- [RemMap Kubernetes and IaC audit](https://github.com/remmapai/remmap) - Offline, zero-dependency static security auditor (`remmap k8s`) for Kubernetes manifests, Helm values, Terraform, Dockerfiles, and Docker Compose files, with SARIF 2.1.0 output. Included in flagship RemMap, which provides security and optimization scanning for MCP servers and configs, agent skills, plugins, A2A cards, and LLM gateways, through a CLI, an MCP server, and CI. MIT.
 
 ## Terminal
 
